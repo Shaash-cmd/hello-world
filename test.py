@@ -5,3 +5,8 @@ def add(a,b):
     a=a+1
     b=b+1
     return (a+b)
+
+def sub(a,b):
+    a=a+1
+    b=b+1
+    return (a+b)
