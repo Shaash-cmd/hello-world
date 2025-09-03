@@ -7,7 +7,6 @@ def add(a,b):
     return (a+b)
 
 def sub(a,b):
-    #adsfasdfa
-    #adfasdfad
-    #afasdfhskjfhks
-    #asdfassdf
+    a=a+1=3
+    c=a+b+5
+    return (a+b)-1
