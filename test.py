@@ -7,6 +7,6 @@ def add(a,b):
     return (a+b)
 
 def sub(a,b):
-    a=a+1
-    c=a+b
-    return (a+b)
+    a=a+1=3
+    c=a+b+5
+    return (a+b)-1
