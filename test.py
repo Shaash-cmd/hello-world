@@ -8,5 +8,5 @@ def add(a,b):
 
 def sub(a,b):
     a=a+1
-    b=b+1
+    c=a+b
     return (a+b)
